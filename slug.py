@@ -304,12 +304,16 @@ def main():
         print(
             f'Nucleotide Region (1-based): {args.start} to {stop_idx} [{strand_label}]'
         )
+        
         print(f'Translated Protein Length: {len(protein_seq)} aa')
+        print(f'\n>{header}\n{protein_seq}\n')
+
 
         myParamMaker = ProteinParam(protein_seq)
         myAAnumber = myParamMaker.aaCount()
 
         print('Number of Amino Acids: {aaNum}'.format(aaNum=myAAnumber))
+        '''
         print(
             'Molecular Weight: {:.1f}'.format(myParamMaker.molecularWeight())
         )
@@ -324,6 +328,7 @@ def main():
             )
         )
         print('Theoretical pI: {:.2f}'.format(myParamMaker.pI()))
+        '''
         print('Amino acid composition:')
 
         if myAAnumber == 0:
