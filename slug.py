@@ -218,13 +218,6 @@ def main():
 
         # ------------------------------------------------------------------#
         # Print the translated protein sequence and its properties
-        print(f'Header: {header}')
-        strand_label = 'Reverse (-)' if args.reverse else 'Forward (+)'
-        print(
-            f'Nucleotide Region (1-based): {args.start} to {stop_idx} [{strand_label}]'
-        )
-        
-        print(f'Translated Protein Length: {len(protein_seq)} aa')
         print(f'\n>{header}\n{protein_seq}\n')
 
         # Compute and display amino acid counts and relative percentages.
